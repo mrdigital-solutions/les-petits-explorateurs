@@ -1,0 +1,15 @@
+{
+  "name": "Les Petits Explorateurs",
+  "short_name": "Explorateurs",
+  "description": "Des activités ludiques de français, mathématiques, sciences et lecture pour les élèves du CP au CM2.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fc",
+  "theme_color": "#5177f5",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
